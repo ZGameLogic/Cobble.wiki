@@ -18,6 +18,27 @@ population is controlled by 2 things: Rations and housing. In order to grow your
 ### days
 days are split up every 12 hours and resolve at noon and midnight. This is when buildings produce, consume and when population grows. Some resources that are produced cannot be stockpiled and anything that is not consumed that day will be lost.
 
+# Buildings
+| Building         | Produces           | Consumes    |
+| ---------------- | ------------------ | ----------- |
+| Town hall        | level cap, housing |             |
+| Builder          | production         |             |
+| Farm             | rations            | wood        |
+| Fishery          | rations            | wood        |
+| Forestry hut     | wood               |             |
+| Mine             | stone, metal       | wood, stone |
+| Home             | housing            |             |
+
+# Military Buildings
+| Building         | Produces           | Consumes    |
+| ---------------- | ------------------ | ----------- |
+| Archery Perch    | Range m            | wood, stone |
+| Spearmen Yard    | Melee m, Range m   | wood        |
+| Knights Barracks | Melee m            | metal       |
+| Wizards Tower    | Magic m, Range m   | magic       |
+| Alchemist Tent   | Magic m  Melee m   | magic, wood |
+| Beast Kennel     | Melee m, Special m | rations     |
+| Summoner Crypt   | Special m          | magic       |
 
 # Milestone features
 ## MVP
