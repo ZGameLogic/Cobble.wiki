@@ -15,6 +15,8 @@ Magic is used to power magical buildings
 # Mechanics
 ### population
 population is controlled by 2 things: Rations and housing. In order to grow your population the rations you produce per day has to be more than the current population. Rations are unable to be stockpiled. Housing is also needed for population to grow. 
+### days
+days are split up every 12 hours and resolve at noon and midnight. This is when buildings produce, consume and when population grows. Some resources that are produced cannot be stockpiled and anything that is not consumed that day will be lost.
 
 
 # Milestone features
