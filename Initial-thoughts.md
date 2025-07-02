@@ -35,6 +35,8 @@ days are split up every 12 hours and resolve at noon and midnight. This is when 
 | Alchemist Tent   | Magic m  Melee m   | magic, wood |
 | Beast Kennel     | Melee m, Special m | rations     |
 | Summoner Crypt   | Special m          | magic       |
+| Ballista Workshop| Siege m            | wood, metal |
+| Golem Foundry    | Siege m, Melee m   | magic, stone|
 
 # Milestone features
 ## MVP
