@@ -38,6 +38,18 @@ days are split up every 12 hours and resolve at noon and midnight. This is when 
 | Ballista Workshop| Siege m            | wood, metal |
 | Golem Foundry    | Siege m, Melee m   | magic, stone|
 
+# Battles
+Battles are simulated and fought out either in real time if clients are connected or as fast as they can be simulated if they aren't. Military force can be calculated by the productions of military buildings. Each military building that has an npc working it at the time of battles will produce x number of units depending on the level.
+### Unit attributes
+| Attribute        | Controls                             |
+| ---------------- | ------------------------------------ |
+| Movement Speed   | How fast the unit moves              |
+| Attack Speed     | How fast the unit attacks            |
+| Attack Damage    | The damage the unit does per attack  |
+| Attack Range     | The range the unit can attack        |
+| Special cooldown | How often special attacks can happen |
+| Health           | How much damage the unit can take    |
+
 # Milestone features
 ## MVP
 building
