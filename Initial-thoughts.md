@@ -21,17 +21,18 @@ days are split up every 12 hours and resolve at noon and midnight. This is when 
 | Builder          | production         |             |
 | Farm             | rations            | wood        |
 | Fishery          | rations            | wood        |
-| Forestry hut     | wood               |             |
+| Logging camp     | wood               |             |
 | Mine             | stone, metal       | wood, stone |
-| Home             | housing            |             |
+| House            | housing            |             |
+
 
 # Military Buildings
 | Building          | Produces           | Consumes     |
 | ----------------- | ------------------ | ------------ |
 | Archery Perch     | Range m            | wood, stone  |
 | Spearmen Yard     | Melee m, Range m   | wood         |
-| Knights Barracks  | Melee m            | metal        |
-| Wizards Tower     | Magic m, Range m   | magic        |
+| Knight Barracks   | Melee m            | metal        |
+| Wizard Tower      | Magic m, Range m   | magic        |
 | Alchemist Tent    | Magic m  Melee m   | magic, wood  |
 | Beast Kennel      | Melee m, Special m | rations      |
 | Summoner Crypt    | Special m          | magic        |
