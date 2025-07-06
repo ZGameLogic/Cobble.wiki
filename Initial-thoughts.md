@@ -44,6 +44,12 @@ at the end of a day buildings can produce. the user can assign buildings a prior
 # Battles
 Battles are simulated and fought out either in real time if clients are connected or as fast as they can be simulated if they aren't. Military force can be calculated by the productions of military buildings. Each military building that has an npc working it at the time of battles will produce x number of units depending on the level.
 
+## PVE Battles
+Sometimes randomly you can get attacked by NPCs
+
+## PVP Battles
+sometimes randomly you can get attacked by players if they want to 
+
 ### Unit attributes
 | Attribute        | Controls                                             |
 | ---------------- | ---------------------------------------------------- |
