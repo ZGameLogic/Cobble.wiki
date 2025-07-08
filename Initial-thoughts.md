@@ -15,6 +15,8 @@ population is controlled by 2 things: Rations and housing. In order to grow your
 days are split up every 12 hours and resolve at noon and midnight. This is when buildings produce, consume and when population grows. Some resources that are produced cannot be stockpiled and anything that is not consumed that day will be lost.
 ### production
 at the end of a day buildings can produce. the user can assign buildings a priority to produce 
+### server boost
+we need something for people when they server boost. Maybe a free building that produces x resources of their choosing based off of the buildings level?
 
 # Buildings
 | Building         | Produces           | Consumes    |
@@ -60,8 +62,7 @@ Battles are simulated and fought out either in real time if clients are connecte
 Sometimes randomly you can get attacked by NPCs
 
 ## PVP Battles
-sometimes randomly you can get attacked by players if they want to 
-
+So I guess I have always wanted to implement some sort of match making system so we could probably do that based off a given players military power.
 
 # Milestone features
 ## MVP
