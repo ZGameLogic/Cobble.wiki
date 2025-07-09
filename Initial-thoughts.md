@@ -4,8 +4,8 @@ Cobble is a city builder with emphasis on producing resources and fighting your 
 <ins>**Production**</ins> is used during construction to advance it. Building/upgrading buildings will cost a certain amount of production and depending on how many builders a player has available will progress that building that amount per game day. For example, an upgrade that costs 3 production in a town with 2 level 1 builders, which have a production of 1 each, will finish the upgrade in 2 game days with a leftover production of 1 on the last day.\
 <ins>**Rations**</ins> are used to feed citizens and control a couple of mechanics. Your towns population cannot go up unless you have excess rations (more rations than current population).\
 <ins>**Wood**</ins> is the most abundant resource and is used in upgrading and building. It is also used in many buildings as a consumption.\
-<ins>**Stone**</ins>\ used in upgrading and building
-<ins>**Metal**</ins>\ used in upgrading and building
+<ins>**Stone**</ins> used in upgrading and building\
+<ins>**Metal**</ins> used in upgrading and building\
 <ins>**Magic**</ins> is used to power magical buildings
 
 # Mechanics
