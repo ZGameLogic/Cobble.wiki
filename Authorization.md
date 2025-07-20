@@ -10,7 +10,6 @@ sequenceDiagram
     Bot->>Discord: Discord Token
     Discord->>Bot: User id, Avatar, Username
     Bot->>Memory: Code, User id
-    Note right of Bot: Code will now be the session token and map to the User id
     Bot->>Client: Rolling Token, User id, Avatar, Username
     Client->>Disk: Rolling Token
 ```
@@ -26,7 +25,6 @@ sequenceDiagram
     Bot->>Discord: Discord Token
     Discord->>Bot: User id, Avatar, Username
     Bot->>Memory: Rolling Token, User id
-    Note right of Bot: Rolling Token will now be the session token and map to the User id
     Bot->>Client: Rolling Token, Session Token, User id, Avatar, Username
     Note left of Bot: Rolling token is rolled and is now different
     Client->>Disk: Rolling Token
