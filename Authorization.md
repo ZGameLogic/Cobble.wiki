@@ -45,4 +45,4 @@ sequenceDiagram
 ```
 
 # Refreshing Rolling Tokens
-Rollings tokens **DO NOT** refresh themselves. Instead, when a user authenticates with a rolling token, that rolling token becomes the current session token. A new token is generated and sent back to the client to authenticate with the next time they connect. Once a rolling token expires, the bot will logout the discord token associated with that rolling token and then removes the record from the database. This means the user will have to log back in with a code from discord.
+Rollings tokens **DO NOT** refresh themselves. Once a user authenticates with their current token, a new token is generated and sent back to the client to authenticate with the next time they connect. Once a rolling token expires, the bot will logout the discord token associated with that rolling token and then remove the record from the database. This means the user will have to log back in with a code from discord.
