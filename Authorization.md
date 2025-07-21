@@ -3,13 +3,15 @@ A code can be obtained by logging in through discord in a browser with the custo
 ```mermaid
 sequenceDiagram
     participant Disk
-    Client->>Bot: Code
+    Note right of Client: Stage is a generated token by the client.<br/>This is used to identify the correct<br/>web socket connection to authenticate.
+    Client->>OAuth2 Website: Stage
+    Client->>Bot: Stage
+    OAuth2 Website->>Bot: Code, Stage
     Bot->>Discord: Code
     Discord->>Bot: Discord Token, Discord Refresh Token, Discord Expiration Date
     Bot->>Database: Rolling Token, Rolling Token Expiration Date, Discord Token, Discord Refresh Token, Discord Expiration Date
     Bot->>Discord: Discord Token
     Discord->>Bot: User id, Avatar, Username
-    Bot->>Memory: Code, User id
     Bot->>Client: Rolling Token, User id, Avatar, Username
     Client->>Disk: Rolling Token
 ```
