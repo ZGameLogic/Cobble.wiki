@@ -70,4 +70,4 @@ building
 defending PVE
 
 # Snap grid system
-<img width="778" height="474" alt="image" src="https://github.com/user-attachments/assets/725f3c33-4665-46f6-8b12-19e219d3781b" />
+<img width="389" height="237" alt="image" src="https://github.com/user-attachments/assets/725f3c33-4665-46f6-8b12-19e219d3781b" />
