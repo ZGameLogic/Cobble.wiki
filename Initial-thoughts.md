@@ -68,3 +68,6 @@ So I guess I have always wanted to implement some sort of match making system so
 ## MVP
 building
 defending PVE
+
+# Snap grid system
+<img width="778" height="474" alt="image" src="https://github.com/user-attachments/assets/725f3c33-4665-46f6-8b12-19e219d3781b" />
